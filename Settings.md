@@ -44,6 +44,10 @@ When a roblox.com Play button opens Umbra, it starts Roblox with your default in
 
 | Setting | Default | What it does |
 | --- | --- | --- |
+| Game update alerts | Off | Tells you when a favorite game updates, with a button to jump in. |
+| Only hear the Roblox window you're using | Off | Mutes every Roblox client except the one in front. |
+| Name Roblox windows after accounts | Off | Each Roblox window title shows which account it is. |
+| Free memory from background clients | Off | Every two minutes, frees memory from clients set to Low or Idle priority. |
 | Friend alerts | On | Pops up when a friend of your active account starts playing, with a button to join them. |
 | Show server location | Off | Shows which city a server is in. Umbra looks up the server's address with ipinfo.io, which also sees your IP address. |
 | Discord status | Off | Shows the game you are in on your Discord profile. See [Discord rich presence](Discord-rich-presence). |
@@ -61,3 +65,9 @@ When a roblox.com Play button opens Umbra, it starts Roblox with your default in
 ## Tray icon
 
 Umbra always has a tray icon. Left click opens Umbra. The menu has **Open Umbra** and **Quit Umbra**.
+
+## Browser extension
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| Allow the Umbra extension | On | Lets the [Browser extension](Browser-extension) connect after you allow it. Each connected extension is listed with a **Disconnect** button. |

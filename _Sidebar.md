@@ -10,10 +10,13 @@
 - [Friends](Friends)
 - [In-game overlay](In-game-overlay)
 - [Discord rich presence](Discord-rich-presence)
+- [Auto-rejoin and alt tools](Auto-rejoin-and-alt-tools)
+- [Stats](Stats)
 
 **Customizing Roblox**
 - [Instances and tuning](Instances-and-tuning)
 - [Umbra theme](Umbra-theme)
+- [Browser extension](Browser-extension)
 
 **Avatar and items**
 - [Catalog, avatar and trades](Catalog-avatar-and-trades)
